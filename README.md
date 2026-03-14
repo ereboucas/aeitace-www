@@ -1,33 +1,35 @@
-* AEITA-CE
+# AEITA-CE
 
+![Screenshot do site AEITA-CE](img/screenshot.png)
 
-A AEITA-CE NASCE COM OBJETIVOS BEM CLAROS: RECONDUZIR AO NOSSO ESTADO OS DIVERSOS CEARENSES QUE SE FORMAM
-ANO A ANO PELO ITA (FORAM 165 APROVADOS DO CEARÁ NO ITA SOMENTE NOS ÚLTIMOS 5 ANOS) E CATALISAR 
-BOAS OPORTUNIDADES PROFISSIONAIS E DE NEGÓCIO PARA OS QUE AQUI RESIDEM.
+Website institucional da **Associação dos Ex-alunos do ITA no Ceará (AEITA-CE)**.
 
-ESSES DOIS GRANDES OBJETIVOS SERÃO ALCANÇADOS POR MEIO DE UMA PARTICIPAÇÃO PROATIVA DA COMUNIDADE ITEANA 
-NOS PRINCIPAIS DEBATES LOCAIS NAS VÁRIAS ÁREAS EM QUE ATUAMOS: PROJETOS, TECNOLOGIA, TI, FINANÇAS E EDUCAÇÃO. 
-TEMOS CIÊNCIA QUE MUITO PODEMOS CONTRIBUIR COM A SOCIEDADE CEARENSE.
+A AEITA-CE tem como missão reconduzir ao Ceará os cearenses formados pelo ITA e catalisar oportunidades profissionais e de negócio para os que residem no estado, atuando nas áreas de projetos, tecnologia, TI, finanças e educação.
 
-* O QUE FAZEMOS
+## Seções
 
+- **Quem Somos** — apresentação da associação e seus objetivos
+- **O Que Fazemos** — áreas de atuação: Head Hunting, Service Hunting, Eventos e Relação com a Sociedade
+- **Contato** — endereço, telefone, e-mail e redes sociais
 
-** HEAD HUNTING
+## Tecnologias
 
-A PARTIR DA NOSSA APROXIMAÇÃO COM O MERCADO LOCAL CONSEGUIMOS IDENTIFICAR E APROXIMAR AS EMPRESAS DOS MELHORES 
-TALENTOS ENTRE EX-ALUNOS E ALUNOS.
+- HTML5, CSS3, jQuery 1.9.1, Bootstrap 2.x
+- Site estático de página única com navegação por âncoras (`#home`, `#about`, `#services`, `#contact`)
 
-** SERVICE HUNTING
+## Como executar
 
-ESTAMOS CONSTANTEMENTE LEVANTANDO OPORTUNIDADES DE NEGÓCIO E PROJETOS QUE PODEM SER REALIZADOS COM O EXPERTISE 
-DAS EMPRESAS CONDUZIDAS POR ITEANOS.
+Servir os arquivos com qualquer servidor estático:
 
-** EVENTOS
+```bash
+python3 -m http.server 8000
+```
 
-PROPORCIONAMOS A INTERAÇÃO DE BIG PLAYERS NACIONAIS E INTERNACIONAIS EM EVENTOS COM EMPRESÁRIOS E COMUNIDADE 
-CEARENSE. ALÉM DISSO, ANUALMENTE RECEBEMOS COM ALEGRIA TODOS OS CEARENSES APROVADOS NO VESTIBULAR.
+Acesse em [http://localhost:8000](http://localhost:8000).
 
-** RELAÇÃO COM SOCIEDADE
+## Contato
 
-ESTAMOS ATENTOS AOS TEMAS QUE PREOCUPAM NOSSA SOCIEDADE E NOS POSICIONAMOS PARA OPINAR E AJUDAR NA BUSCA DE 
-SOLUÇÕES JUNTO AOS CIDADÃOS E GOVERNO.
+- **Endereço:** Av. Dom Luís, 500, Sala 915 — Aldeota, Fortaleza/CE — CEP 60160-230
+- **Telefone:** (85) 9998 8822
+- **E-mail:** contato@aeitace.com.br
+- [Facebook](https://www.facebook.com/aeitace) | [LinkedIn](https://www.linkedin.com/company/aeita-ce)
